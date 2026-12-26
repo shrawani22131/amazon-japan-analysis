@@ -2,8 +2,6 @@
 
 An independent Power BI project by Shrawani Shinde. Not affiliated with Amazon.
 
-[Open the interactive dashboard] - https://app.powerbi.com/groups/me/reports/b4ceec67-3ae4-491a-a700-c7413964dbb7/20a5f80168a6208c6183?experience=power-bi
-
 ![Dashboard](dashboard.png)
 
 ## Questions
